@@ -1,0 +1,15 @@
+{
+  "token": "",
+  "prefix": "/",
+  "owner_id": 1087968824,
+  "owner_name": "SAGOR",
+  "bot_name": "SAGOR-TG-BOT",
+  "greetNewMembers": {
+    "enabled": true,
+    "gifUrl": "https://i.imgur.com/fVMh6gO.gif"
+  },
+  "autoUpdate": {
+    "enabled": true,
+    "repo": "SAGOR/TG-BOT"
+  }
+}
