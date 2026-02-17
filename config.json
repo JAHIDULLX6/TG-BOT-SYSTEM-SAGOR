@@ -1,8 +1,9 @@
 {
-  "token": "",
+  "token": "8271573880:AAGcgn0QkhgBhcwir5sovQykGkIGNLmEEfw",
   "prefix": "/",
-  "owner_id": 1087968824,
+  "owner_id": "1087968824",
   "owner_name": "SAGOR",
+  "admins": [1087968824],
   "bot_name": "SAGOR-TG-BOT",
   "greetNewMembers": {
     "enabled": true,

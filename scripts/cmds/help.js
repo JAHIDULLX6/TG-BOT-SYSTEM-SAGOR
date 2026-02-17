@@ -16,7 +16,7 @@ module.exports = {
   onStart: async function ({ bot, chatId, args }) {
     try {
       const config = require('../../config.json');
-      const commandsDir = path.join(__dirname, '.');
+      const commandsDir = __dirname;
       const files = fs.readdirSync(commandsDir).filter(file => file.endsWith('.js'));
 
       const categories = {};
@@ -24,7 +24,7 @@ module.exports = {
 
       for (const file of files) {
         try {
-          delete require.cache[require.resolve(path.join(commandsDir, file))];
+          
           const cmd = require(path.join(commandsDir, file));
           if (cmd.config && cmd.config.name) {
             const category = cmd.config.category || 'Uncategorized';

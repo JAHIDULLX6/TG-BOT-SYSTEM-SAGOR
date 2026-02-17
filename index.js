@@ -16,7 +16,7 @@ app.get('/status', (req, res) => {
     res.json({
         status: 'running',
         uptime: process.uptime(),
-        bot: 'sagor Telegram Bot',
+        bot: 'Sagor Telegram Bot',
         version: '2.0.0',
         author: 'JAHIDUL ISLAM SAGOR'
     });
@@ -24,12 +24,12 @@ app.get('/status', (req, res) => {
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, '0.0.0.0', () => {
-    console.log(gradient.pastel(`🌐 Server running on port ${PORT}`));
+    //console.log(gradient.pastel(`🌐 Server running on port ${PORT}`));
 });
 
 function startProject() {
-    console.log(gradient.rainbow('\n🚀 Starting Sagor Telegram Bot...\n'));
-    
+    //console.log(gradient.rainbow('\n🚀 Starting SaGor Bot...\n'));
+
     const child = spawn("node", ["main.js"], {
         cwd: __dirname,
         stdio: "inherit",

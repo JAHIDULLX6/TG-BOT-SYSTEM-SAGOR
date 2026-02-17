@@ -1,0 +1,34 @@
+module.exports = {
+  userBanned: "🛑 𝗕ᴀɴɴᴇᴅ! 𝗬ᴏᴜ ᴄᴀɴ'ᴛ ᴜsᴇ ᴛʜᴇ 𝗕ᴏᴛ!\n────────────────\n» 𝗥ᴇᴀsᴏɴ: %1\n» 𝗧ɪᴍᴇ: %2\n» 𝗨sᴇʀ 𝗜ᴅ: %3\n────────────────",
+
+  threadBanned: "🛑 𝗕ᴀɴɴᴇᴅ! 𝗧ʜɪs ɢʀᴏᴜᴘ ᴄᴀɴ'ᴛ ᴜsᴇ ᴛʜᴇ 𝗕ᴏᴛ!\n────────────────\n» 𝗥ᴇᴀsᴏɴ: %1\n» 𝗧ɪᴍᴇ: %2\n» 𝗧ʜʀᴇᴀᴅ 𝗜ᴅ: %3\n────────────────",
+
+  onlyAdminBox: "⚡ Only admins can use this bot in this group.",
+  onlyAdminBot: "🔐 Bot admin only!\nYou can't use this command.",
+
+  commandNotFound: "🤖 Command not found!\nType %2help to see all commands 👾",
+  commandNotFound2: "⭕ Strict prefix only!\nType %1help",
+
+  commandSyntaxError: "⚠️ Incorrect syntax!\nUse %1help %2",
+
+  onlyAdmin: "🛡️ Only group admins can use \"%1\".",
+  onlyAdminToUseOnReply: "🛡️ Admin reply only \"%1\".",
+  onlyAdminToUseOnReaction: "🛡️ Admin react only \"%1\".",
+
+  onlyAdminBot2: "🔒 Bot admin only: \"%1\".",
+  onlyAdminBot2ToUseOnReply: "🔒 Bot admin reply only \"%1\".",
+  onlyAdminBot2ToUseOnReaction: "🔒 Bot admin react only \"%1\".",
+
+  waitingForCommand: "⏳ Please wait %1s to use this command again.",
+
+  errorOccurred: "💥 Error [%1]\nCommand \"%2\"\n────────────────\n%3",
+  errorOccurred2: "💥 Error [%1]\nOnChat \"%2\"\n────────────────\n%3",
+  errorOccurred3: "💥 Error [%1]\nOnReply \"%2\"\n────────────────\n%3",
+  errorOccurred4: "💥 Error [%1]\nOnReaction \"%2\"\n────────────────\n%3",
+  errorOccurred5: "💥 Error [%1]\nOnEvent \"%2\"\n────────────────\n%3",
+  errorOccurred6: "💥 Error [%1]\nOnEvent \"%2\"\n────────────────\n%3",
+  errorOccurred7: "💥 Error [%1]\nOnAnyEvent \"%2\"\n────────────────\n%3",
+
+  cannotFindCommandName: "❌ Can't find command name to execute reply!",
+  cannotFindCommand: "❌ Can't find command \"%1\" to execute reply!"
+};
